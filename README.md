@@ -26,19 +26,18 @@ Portfolio_website/
 │   ├── wastebazaar.html    # Case study
 │   ├── yearbook.html       # Case study
 │   ├── closet-manager.html # Case study
-│   └── kora.html           # Case study (in progress)
+│   ├── workshopos.html     # Case study
+│   └── pulse-performance.html # Case study
 ├── styles/
 │   ├── main.css            # Design system + home sections
 │   ├── case.css            # Shared case-study system (palette via CSS vars)
 │   ├── wastebazaar.css     # WasteBazaar page (pine/lime)
 │   ├── closet-manager.css  # Closet Manager (raisin black/earth yellow/light green)
-│   ├── yearbook.css        # Yearbook (brand blue/bright peach)
-│   └── case-study.css      # Legacy layouts, now only used by kora.html
+│   └── yearbook.css        # Yearbook (brand blue/bright peach)
 ├── scripts/
 │   ├── main.js             # Home: loader, cursor, canvas, scroll
 │   ├── case.js             # Closet/Yearbook: reveals, counters, parallax (vanilla)
-│   ├── wastebazaar.js      # WasteBazaar: same system, page-scoped
-│   └── case-study.js       # Legacy, now only used by kora.html
+│   └── wastebazaar.js      # WasteBazaar: same system, page-scoped
 └── assets/                 # Case study imagery
 ```
 

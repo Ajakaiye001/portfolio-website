@@ -598,6 +598,7 @@ body.menu-open .nav-burger span:nth-child(2) { transform: translateY(-3.25px) ro
   display: block;
   margin-bottom: 18px;
 }
+.work-title--long { font-size: clamp(30px, 3.5vw, 54px) !important; }
 .work-title {
   font-weight: 750;
   font-variation-settings: 'opsz' 60, 'wdth' 84;

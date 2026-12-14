@@ -144,6 +144,9 @@
   text-transform: uppercase;
   margin-left: -0.04em;
 }
+/* Long single words (PERFORMANCE, WORKSHOP) need a smaller ceiling to stay inside their column */
+.cs-hero-title--long { font-size: clamp(40px, 5.3vw, 92px); overflow-wrap: normal; }
+
 .cs-hero-sub {
   font-family: var(--serif);
   font-style: italic;

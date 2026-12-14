@@ -49,7 +49,7 @@
       <div class="cs-hero-grid">
         <div data-enter="1">
           <span class="cs-hero-eyebrow">Case Study · SaaS · Design &amp; Build</span>
-          <h1 class="cs-hero-title">Pulse<br>Performance</h1>
+          <h1 class="cs-hero-title cs-hero-title--long">Pulse<br>Performance</h1>
           <p class="cs-hero-sub">
             Performance intelligence for elite football clubs. Readiness, training
             load, injury risk and match output modelled together, so the next
@@ -73,7 +73,7 @@
         <div class="cs-chips" role="list" aria-label="Headline facts">
           <span class="cs-chip" role="listitem"><strong>32</strong> routes</span>
           <span class="cs-chip" role="listitem"><strong>7</strong> roles, gated</span>
-          <span class="cs-chip" role="listitem"><strong>0</strong> WCAG AA failures</span>
+          <span class="cs-chip" role="listitem"><strong>0</strong> AA contrast failures</span>
         </div>
       </div>
     </header>
@@ -122,7 +122,7 @@
          USER RESEARCH
     ============================================= -->
     <section class="cs-section" aria-labelledby="pp-users">
-      <span class="cs-label">User research</span>
+      <span class="cs-label">Research plan</span>
       <h2 class="cs-h2 cs-reveal" id="pp-users">Two questionnaires, two very <em>different</em> jobs.</h2>
       <p class="cs-body cs-reveal">
         The people who read this product and the people who feed it are not the
@@ -171,48 +171,49 @@
           <p>Each one is written to force a design decision rather than collect an
           opinion. "Which number first" settles hierarchy. "What would stop you
           acting" settles how much evidence an answer must carry. "What are you
-          uncomfortable sharing" settles the permission model, and that turned out
-          to be the question that changed the most.</p>
+          uncomfortable sharing" settles the permission model, and it is the question
+          I expect to change the design most.</p>
         </div>
       </div>
 
       <p class="cs-body cs-reveal" style="margin-top: clamp(34px, 5vh, 56px)">
-        The value is not in the answers, it is in the line from each answer to a
-        thing on the screen. Where that line could not be drawn, the finding did not
-        earn a feature.
+        Until real answers exist, I designed against the assumptions below. Each one
+        is paired with the thing on screen it produced, so when real responses come
+        in, it is clear what changes. Where that line could not be drawn, the
+        assumption did not earn a feature.
       </p>
 
       <dl class="pp-spec cs-reveal">
         <div>
-          <dt>Morning, not evening</dt>
+          <dt>Assumed: morning, not evening</dt>
           <dd>Session plans get committed early, before anyone is at a desk. The dashboard is written for 08:30. It opens with the date, the time, and one sentence naming how many athletes need a decision <em>today</em>.</dd>
         </div>
         <div>
-          <dt>Four systems, one call</dt>
-          <dd>Staff described opening a GPS platform, a wellness app, a spreadsheet and the physio's notes to make a single decision. One workspace; the squad selector scopes every screen; no second tab.</dd>
+          <dt>Assumed: four systems, one call</dt>
+          <dd>Staff open a GPS platform, a wellness app, a spreadsheet and the physio's notes to make a single decision. One workspace; the squad selector scopes every screen; no second tab.</dd>
         </div>
         <div>
-          <dt>Availability first</dt>
+          <dt>Assumed: availability first</dt>
           <dd>The first number reached for is who is fit, not who is loaded. Availability leads the command band and load sits behind it, the reverse of how most monitoring tools open.</dd>
         </div>
         <div>
-          <dt>No reasoning, no action</dt>
+          <dt>Assumed: no reasoning, no action</dt>
           <dd>A recommendation without visible working gets ignored, and ignoring it once means never trusting it again. The assistant returns named athletes, their figures, the adjustment and its sources. Never a bare paragraph.</dd>
         </div>
         <div>
-          <dt>Sixty seconds, then nothing</dt>
+          <dt>Assumed: sixty seconds, then nothing</dt>
           <dd>Athletes abandon check-ins that outstay their welcome, and a wellness signal with gaps in it is worse than none. Four questions, in the Hooper tradition, answered before training.</dd>
         </div>
         <div>
-          <dt>Clinical detail is different</dt>
-          <dd>The strongest response in the athlete instrument: willingness to share how they feel, real discomfort at coaches reading a diagnosis. This is where role-based segregation came from. It is a research finding before it is an engineering one.</dd>
+          <dt>Assumed: clinical detail is different</dt>
+          <dd>Athletes will share how they feel but not want coaches reading a diagnosis. This is where role-based segregation came from: a user need before it is an engineering one.</dd>
         </div>
         <div>
-          <dt>Give the numbers back</dt>
+          <dt>Assumed: give the numbers back</dt>
           <dd>Athletes will feed a system that shows them something. Hence an athlete role with a personal readiness view, rather than a write-only questionnaire.</dd>
         </div>
         <div>
-          <dt>Pitchside, not at a desk</dt>
+          <dt>Assumed: pitchside, not at a desk</dt>
           <dd>The moment of need is frequently on grass. Mobile keeps the hierarchy instead of truncating it, and the live session screen is designed phone-first.</dd>
         </div>
       </dl>
@@ -422,7 +423,7 @@
       </div>
 
       <p class="cs-body cs-reveal" style="margin-top: clamp(28px, 4vh, 44px)">
-        Those six routes are the spine of the product. The full set, and what each one is for, is walked through further down.
+        Those six routes are the spine of the product. The rest are one click away in the live app at the end of this page.
       </p>
     </section>
 
@@ -490,165 +491,6 @@
           <p>The permission matrix is administered in the product rather than buried
           in a config file, so an admin can see exactly which role reaches which data
           category, including the medical one.</p>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============================================
-         THE SIDEBAR, SCREEN BY SCREEN
-    ============================================= -->
-    <section class="cs-section cs-section--ink" aria-labelledby="pp-nav">
-      <span class="cs-label">The product, screen by screen</span>
-      <h2 class="cs-h2 cs-reveal" id="pp-nav">Twelve destinations, <em>two</em> groups.</h2>
-      <p class="cs-body cs-reveal">
-        The sidebar splits in two, and the split is the information architecture in
-        miniature. <strong>Performance</strong> is the work: the nine screens a coach
-        or scientist moves between while deciding what happens today.
-        <strong>Workspace</strong> is the three screens that exist so the first nine
-        can be trusted: what changed, what is scheduled, and who is allowed to see
-        it. Nothing lives in the sidebar that a role cannot reach, so the navigation
-        is never advertising a door that is locked.
-      </p>
-
-      <span class="cs-label cs-reveal" style="margin-top: clamp(40px, 6vh, 72px)">Performance</span>
-      <div class="pp-shots pp-shots--3">
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/dashboard.webp" data-lightbox>
-            <img src="../assets/pulse-performance/dashboard.webp"
-                 alt="The dashboard: a dark command band with squad readiness, availability and the next fixture, above lighter cards."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>01 · Dashboard</figcaption>
-          <p>The 08:30 screen. Readiness, availability, who needs a decision today, and one route into each. It is the only screen that answers a question you did not have to ask.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/athletes.webp" data-lightbox>
-            <img src="../assets/pulse-performance/athletes.webp"
-                 alt="The athlete directory: a filterable table of the squad with readiness, load and availability columns."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>02 · Athletes</figcaption>
-          <p>All 80, filterable by squad, position group, availability and risk. A table because this is a scanning task, not a browsing one.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/teams.webp" data-lightbox>
-            <img src="../assets/pulse-performance/teams.webp"
-                 alt="The teams screen showing three squads, each with a crest, readiness dial and squad profile."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>03 · Teams</figcaption>
-          <p>Three squads with their own crest, staff and readiness. The selector here scopes every other screen in the product.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/training.webp" data-lightbox>
-            <img src="../assets/pulse-performance/training.webp"
-                 alt="The training screen: a weekly session planner with drills, attendance and load."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>04 · Training</figcaption>
-          <p>Plan the week and watch the modelled load move as you write it. The cost of a session before it is run, not after.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/matches.webp" data-lightbox>
-            <img src="../assets/pulse-performance/matches.webp"
-                 alt="The match centre listing fixtures with scores and team output metrics."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>05 · Matches</figcaption>
-          <p>Fixtures, results and the shape of each performance. Match output is the outcome the training week was arguing about.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/analytics.webp" data-lightbox>
-            <img src="../assets/pulse-performance/analytics.webp"
-                 alt="The analytics screen with line, area, scatter, radar and bar charts across the squad."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>06 · Analytics</figcaption>
-          <p>Where the squad-level questions get answered: acute against chronic load, load spike against injury risk, unit comparison, match trend.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/ai-insights.webp" data-lightbox>
-            <img src="../assets/pulse-performance/ai-insights.webp"
-                 alt="The AI insights screen with suggested questions and a plain-language input."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>07 · AI insights</figcaption>
-          <p>Ask in plain language instead of building a query. Every answer carries its athletes, its figures, a confidence score and its sources.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/live.webp" data-lightbox>
-            <img src="../assets/pulse-performance/live.webp"
-                 alt="The live session screen monitoring athletes in real time during a training session."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>08 · Live session</figcaption>
-          <p>The session as it happens rather than a report about it afterwards. Built phone-first, because this screen is used on grass.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/reports.webp" data-lightbox>
-            <img src="../assets/pulse-performance/reports.webp"
-                 alt="The reports screen offering weekly, medical, match and athlete reports with export options."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>09 · Reports</figcaption>
-          <p>Weekly, medical, match and athlete reports generated from live data, exported to PDF or CSV for the people who do not log in.</p>
-        </figure>
-      </div>
-
-      <span class="cs-label cs-reveal" style="margin-top: clamp(48px, 7vh, 84px)">Workspace</span>
-      <div class="pp-shots pp-shots--3">
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/notifications.webp" data-lightbox>
-            <img src="../assets/pulse-performance/notifications.webp"
-                 alt="The notifications screen listing flagged athletes, wellness submissions and schedule changes."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>10 · Notifications</figcaption>
-          <p>Threshold crossings, missed check-ins and schedule changes. The things that should find you rather than wait to be discovered.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/calendar.webp" data-lightbox>
-            <img src="../assets/pulse-performance/calendar.webp"
-                 alt="The calendar screen showing sessions, fixtures and medical appointments across the month."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>11 · Calendar</figcaption>
-          <p>Sessions, fixtures and medical appointments on one timeline. The answer to “what is actually happening this week”.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/settings.webp" data-lightbox>
-            <img src="../assets/pulse-performance/settings.webp"
-                 alt="The settings screen with profile, team, roles, notifications, integrations, security and branding sections."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>12 · Settings</figcaption>
-          <p>Profile, team, roles, integrations, security and branding. Where the permission model in the previous section is actually administered.</p>
-        </figure>
-      </div>
-
-      <p class="cs-body cs-reveal" style="margin-top: clamp(40px, 6vh, 72px)">
-        One destination is deliberately not in the sidebar. The command palette has
-        no home, because it is meant to be reached from wherever you already are.
-      </p>
-
-      <div class="pp-shots pp-shots--2">
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/command-palette.webp" data-lightbox>
-            <img src="../assets/pulse-performance/command-palette.webp"
-                 alt="The command palette open over the dashboard, searching athletes, fixtures and reports."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>⌘K</figcaption>
-          <p>Every athlete by name or squad number, every fixture and every report, at keyboard speed. ⌘B collapses the sidebar, ⌘I opens notifications.</p>
-        </figure>
-        <figure class="pp-shot cs-reveal">
-          <a class="cs-zoom" href="../assets/pulse-performance/athlete-profile.webp" data-lightbox>
-            <img src="../assets/pulse-performance/athlete-profile.webp"
-                 alt="A single athlete's profile page with readiness history, load charts and availability status."
-                 width="1800" height="1125" loading="lazy" />
-          </a>
-          <figcaption>Athlete profile</figcaption>
-          <p>Not a sidebar item but the destination most of them lead to. Every number in the product is a link, and this is usually where it lands.</p>
         </figure>
       </div>
     </section>
